@@ -1,0 +1,1134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="PHOTOLAND Photography Studio — Capturing Moments. Creating Memories. Luxury wedding, portrait, fashion, event, product, baby photography, and cinematic videography." />
+  <title>PHOTOLAND | Capturing Moments. Creating Memories.</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="Assets/images/logo.png" />
+
+  <!-- Google Fonts: Cormorant Garamond (Editorial Serif) & Plus Jakarta Sans (Clean Modern Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="Assets/css/style.css" />
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNavbar" data-bs-offset="90" tabindex="0">
+
+  <!-- ==================== PRELOADER ==================== -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="aperture-spinner">
+        <img src="Assets/images/logo.png" alt="PHOTOLAND Emblem" class="preloader-logo" />
+      </div>
+      <span class="preloader-brand">PHOTOLAND</span>
+      <span class="preloader-sub">Capturing Moments. Creating Memories.</span>
+    </div>
+  </div>
+
+  <!-- ==================== NAVIGATION BAR ==================== -->
+  <header>
+    <nav id="mainNavbar" class="navbar navbar-expand-lg fixed-top navbar-dark photoland-navbar" aria-label="Main Navigation">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#hero">
+          <span class="brand-logo-wrap">
+            <img src="Assets/images/logo.png" alt="PHOTOLAND Logo" class="brand-logo-img" />
+          </span>
+          <span class="brand-wordmark">
+            <span class="brand-title">PHOTOLAND</span>
+            <span class="brand-subtitle"><i class="bi bi-camera2 me-1"></i>Photography Studio</span>
+          </span>
+        </a>
+
+        <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="toggler-line"></span>
+          <span class="toggler-line"></span>
+          <span class="toggler-line"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarContent">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+            <li class="nav-item">
+              <a class="nav-link active" href="#hero">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#services">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#gallery">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#team">Our Team</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+            <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+              <a class="btn btn-gold-nav js-scroll-booking" href="#contact">
+                <i class="bi bi-calendar2-check me-2"></i>Book Now
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== 1. HERO SECTION ==================== -->
+    <section id="hero" class="hero-section d-flex align-items-center">
+      <div class="hero-bg-wrapper" aria-hidden="true">
+        <div class="hero-bg-image"></div>
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container position-relative z-2">
+        <div class="row justify-content-center text-center">
+          <div class="col-lg-10 col-xl-9">
+            <div class="hero-badge hero-animate" data-delay="100">
+              <span class="badge-line"></span>
+              <span>Fine Art &amp; Editorial Photography Studio</span>
+              <span class="badge-line"></span>
+            </div>
+
+            <h1 class="hero-title hero-animate" data-delay="220">
+              <span class="reveal-text">PHOTOLAND</span>
+            </h1>
+
+            <p class="hero-tagline hero-animate" data-delay="360">
+              Capturing Moments. Creating Memories.
+            </p>
+
+            <p class="hero-subtitle hero-animate" data-delay="480">
+              Every picture tells a story. Let us capture yours.
+            </p>
+
+            <div class="hero-actions d-flex flex-wrap justify-content-center gap-3 hero-animate" data-delay="620">
+              <a href="#gallery" class="btn btn-gold-primary">
+                <span>Explore Our Gallery</span>
+                <i class="bi bi-arrow-right ms-2"></i>
+              </a>
+              <a href="#contact" class="btn btn-outline-warm js-scroll-booking">
+                <i class="bi bi-camera me-2"></i>
+                <span>Book a Session</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About Us">
+        <span class="scroll-text">Scroll</span>
+        <span class="scroll-mouse">
+          <span class="scroll-wheel"></span>
+        </span>
+      </a>
+    </section>
+
+    <!-- ==================== 3. ABOUT US SECTION ==================== -->
+    <section id="about" class="section-padding bg-charcoal-deep">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <!-- Visual Composition -->
+          <div class="col-lg-6 reveal-on-scroll" data-animation="slide-left">
+            <div class="about-visual-grid">
+              <div class="about-main-frame">
+                <img src="Assets/images/studio.jpg" alt="PHOTOLAND luxury photography studio interior with lighting gear" class="img-fluid about-studio-img" />
+                <div class="about-frame-accent"></div>
+              </div>
+              <div class="about-inset-frame">
+                <img src="Assets/images/about.jpg" alt="Camera artistry and precision lens work at PHOTOLAND" class="img-fluid" />
+              </div>
+              <div class="about-founder-pill">
+                <img src="Assets/images/profile.jpg" alt="Studio Founder Portrait" class="founder-pill-avatar" />
+                <div>
+                  <span class="pill-title">Crafted in Studio</span>
+                  <span class="pill-sub">Full-Frame &amp; Medium Format</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Narrative & Counters -->
+          <div class="col-lg-6 reveal-on-scroll" data-animation="slide-up">
+            <div class="section-eyebrow">About PHOTOLAND</div>
+            <h2 class="section-heading">Behind Every Beautiful Frame</h2>
+            <div class="heading-divider mb-4"></div>
+
+            <p class="lead-copy mb-3">
+              At PHOTOLAND, we believe photography is more than pressing a shutter—it is the art of preserving fleeting human emotion in timeless visual form.
+            </p>
+            <p class="body-copy mb-3">
+              Born from a deep passion for authentic storytelling, our studio blends editorial composition, masterful natural and studio lighting, and understated luxury. Whether it is an intimate wedding glance, a high-fashion editorial, or a quiet family milestone, we direct every session with calm precision and warmth.
+            </p>
+            <p class="body-copy mb-4">
+              Every frame undergoes bespoke, hand-crafted color grading and high-end editorial retouching—honoring genuine skin tones, rich shadow detail, and film-inspired luminance so your photographs feel effortless decades from now.
+            </p>
+
+            <div class="d-flex flex-wrap align-items-center gap-3 mb-5">
+              <a href="#services" class="btn btn-gold-primary btn-sm-lux">
+                Discover Our Craft <i class="bi bi-arrow-up-right ms-1"></i>
+              </a>
+              <a href="Assets/documents/PHOTOLAND-Session-Guide.html" target="_blank" rel="noopener" class="btn btn-outline-warm btn-sm-lux">
+                <i class="bi bi-journal-richtext me-2"></i>Session Lookbook Guide
+              </a>
+            </div>
+
+            <!-- Animated Statistics Counters -->
+            <div class="row g-3 stats-grid" id="statsSection">
+              <div class="col-6 col-sm-3">
+                <div class="stat-card">
+                  <div class="stat-number">
+                    <span class="counter" data-target="500">0</span><span class="stat-plus">+</span>
+                  </div>
+                  <div class="stat-label">Happy Clients</div>
+                </div>
+              </div>
+              <div class="col-6 col-sm-3">
+                <div class="stat-card">
+                  <div class="stat-number">
+                    <span class="counter" data-target="1000">0</span><span class="stat-plus">+</span>
+                  </div>
+                  <div class="stat-label">Moments Captured</div>
+                </div>
+              </div>
+              <div class="col-6 col-sm-3">
+                <div class="stat-card">
+                  <div class="stat-number">
+                    <span class="counter" data-target="5">0</span><span class="stat-plus">+</span>
+                  </div>
+                  <div class="stat-label">Years of Creativity</div>
+                </div>
+              </div>
+              <div class="col-6 col-sm-3">
+                <div class="stat-card">
+                  <div class="stat-number">
+                    <span class="counter" data-target="50">0</span><span class="stat-plus">+</span>
+                  </div>
+                  <div class="stat-label">Events Covered</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. OUR SERVICES SECTION ==================== -->
+    <section id="services" class="section-padding bg-matte-black">
+      <div class="container">
+        <div class="row justify-content-center text-center mb-5 reveal-on-scroll" data-animation="fade-up">
+          <div class="col-lg-8">
+            <div class="section-eyebrow">What We Offer</div>
+            <h2 class="section-heading">Curated Photography &amp; Film Services</h2>
+            <div class="heading-divider mx-auto mb-3"></div>
+            <p class="body-copy">
+              Tailored visual storytelling across weddings, fashion editorials, milestone portraits, and commercial campaigns.
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <!-- Service 1: Wedding Photography -->
+          <div class="col-sm-6 col-lg-3 reveal-on-scroll" data-animation="fade-up">
+            <article class="service-card">
+              <img src="Assets/images/services/wedding.jpg" alt="Wedding Photography" class="service-bg" loading="lazy" />
+              <div class="service-overlay"></div>
+              <div class="service-content">
+                <div class="service-icon"><i class="bi bi-hearts"></i></div>
+                <h3 class="service-title">Wedding Photography</h3>
+                <p class="service-desc">Documentary elegance capturing vows, candid tears, and grand celebrations with timeless artistry.</p>
+                <a href="#contact" class="service-link js-select-service" data-service="Wedding Photography">
+                  Explore More <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Service 2: Pre-Wedding Photography -->
+          <div class="col-sm-6 col-lg-3 reveal-on-scroll" data-animation="fade-up">
+            <article class="service-card">
+              <img src="Assets/images/services/pre-wedding.jpg" alt="Pre-Wedding Photography" class="service-bg" loading="lazy" />
+              <div class="service-overlay"></div>
+              <div class="service-content">
+                <div class="service-icon"><i class="bi bi-sun"></i></div>
+                <h3 class="service-title">Pre-Wedding Photography</h3>
+                <p class="service-desc">Romantic destination and golden-hour couple sessions crafted around your personal chemistry.</p>
+                <a href="#contact" class="service-link js-select-service" data-service="Pre-Wedding Photography">
+                  Explore More <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Service 3: Portrait Photography -->
+          <div class="col-sm-6 col-lg-3 reveal-on-scroll" data-animation="fade-up">
+            <article class="service-card">
+              <img src="Assets/images/services/portrait.jpg" alt="Portrait Photography" class="service-bg" loading="lazy" />
+              <div class="service-overlay"></div>
+              <div class="service-content">
+                <div class="service-icon"><i class="bi bi-person-bounding-box"></i></div>
+                <h3 class="service-title">Portrait Photography</h3>
+                <p class="service-desc">Expressive studio and environmental portraits celebrating character, confidence, and grace.</p>
+                <a href="#contact" class="service-link js-select-service" data-service="Portrait Photography">
+                  Explore More <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Service 4: Fashion Photography -->
+          <div class="col-sm-6 col-lg-3 reveal-on-scroll" data-animation="fade-up">
+            <article class="service-card">
+              <img src="Assets/images/services/fashion.jpg" alt="Fashion Photography" class="service-bg" loading="lazy" />
+              <div class="service-overlay"></div>
+              <div class="service-content">
+                <div class="service-icon"><i class="bi bi-stars"></i></div>
+                <h3 class="service-title">Fashion Photography</h3>
+                <p class="service-desc">High-contrast editorial lookbooks, designer campaigns, and model portfolio direction.</p>
+                <a href="#contact" class="service-link js-select-service" data-service="Fashion Photography">
+                  Explore More <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Service 5: Event Photography -->
+          <div class="col-sm-6 col-lg-3 reveal-on-scroll" data-animation="fade-up">
+            <article class="service-card">
+              <img src="Assets/images/services/event.jpg" alt="Event Photography" class="service-bg" loading="lazy" />
+              <div class="service-overlay"></div>
+              <div class="service-content">
+                <div class="service-icon"><i class="bi bi-calendar-event"></i></div>
+                <h3 class="service-title">Event Photography</h3>
+                <p class="service-desc">Dynamic coverage for galas, concerts, corporate summits, and private milestone evenings.</p>
+                <a href="#contact" class="service-link js-select-service" data-service="Event Photography">
+                  Explore More <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Service 6: Product Photography -->
+          <div class="col-sm-6 col-lg-3 reveal-on-scroll" data-animation="fade-up">
+            <article class="service-card">
+              <img src="Assets/images/services/product.jpg" alt="Product Photography" class="service-bg" loading="lazy" />
+              <div class="service-overlay"></div>
+              <div class="service-content">
+                <div class="service-icon"><i class="bi bi-gem"></i></div>
+                <h3 class="service-title">Product Photography</h3>
+                <p class="service-desc">Precision studio lighting and sculptural styling for luxury watches, beauty, and brand goods.</p>
+                <a href="#contact" class="service-link js-select-service" data-service="Product Photography">
+                  Explore More <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Service 7: Baby Photography -->
+          <div class="col-sm-6 col-lg-3 reveal-on-scroll" data-animation="fade-up">
+            <article class="service-card">
+              <img src="Assets/images/services/baby.jpg" alt="Baby Photography" class="service-bg" loading="lazy" />
+              <div class="service-overlay"></div>
+              <div class="service-content">
+                <div class="service-icon"><i class="bi bi-emoji-smile"></i></div>
+                <h3 class="service-title">Baby Photography</h3>
+                <p class="service-desc">Gentle, warm, and joyful newborn and toddler sessions in a calm, family-friendly studio.</p>
+                <a href="#contact" class="service-link js-select-service" data-service="Baby Photography">
+                  Explore More <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Service 8: Cinematic Videography -->
+          <div class="col-sm-6 col-lg-3 reveal-on-scroll" data-animation="fade-up">
+            <article class="service-card">
+              <img src="Assets/images/services/videography.jpg" alt="Cinematic Videography" class="service-bg" loading="lazy" />
+              <div class="service-overlay"></div>
+              <div class="service-content">
+                <div class="service-icon"><i class="bi bi-film"></i></div>
+                <h3 class="service-title">Cinematic Videography</h3>
+                <p class="service-desc">4K narrative highlight films, stabilized motion storytelling, and bespoke sound design.</p>
+                <a href="#contact" class="service-link js-select-service" data-service="Cinematic Videography">
+                  Explore More <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. OUR GALLERY SECTION ==================== -->
+    <section id="gallery" class="section-padding bg-charcoal-deep">
+      <div class="container">
+        <div class="row justify-content-center text-center mb-4 reveal-on-scroll" data-animation="fade-up">
+          <div class="col-lg-8">
+            <div class="section-eyebrow">Portfolio Showcase</div>
+            <h2 class="section-heading">Stories Through Our Lens</h2>
+            <div class="heading-divider mx-auto mb-3"></div>
+            <p class="body-copy">
+              Explore selected works across weddings, intimate portraits, editorial fashion, live events, and serene landscapes.
+            </p>
+          </div>
+        </div>
+
+        <!-- Category Filter Buttons -->
+        <div class="gallery-filters d-flex flex-wrap justify-content-center gap-2 mb-5 reveal-on-scroll" data-animation="fade-up" role="tablist" aria-label="Gallery Categories">
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="wedding">Wedding</button>
+          <button type="button" class="filter-btn" data-filter="portraits">Portraits</button>
+          <button type="button" class="filter-btn" data-filter="fashion">Fashion</button>
+          <button type="button" class="filter-btn" data-filter="events">Events</button>
+          <button type="button" class="filter-btn" data-filter="nature">Nature</button>
+        </div>
+
+        <!-- Masonry Gallery Grid (19 High-Resolution Photos) -->
+        <div class="masonry-gallery" id="galleryGrid">
+          <!-- Wedding (4) -->
+          <figure class="gallery-item ratio-tall" data-category="wedding" data-title="Golden Hour Vows" data-caption="Warm sunset silhouette celebrating a bride and groom amidst floral elegance.">
+            <img src="Assets/images/gallery/wedding/wedding-1.jpg" alt="Golden Hour Wedding Couple" loading="lazy" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-cat">Wedding</span>
+              <h3 class="gallery-item-title">Golden Hour Vows</h3>
+              <span class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+            </figcaption>
+          </figure>
+
+          <!-- Portraits (1) -->
+          <figure class="gallery-item ratio-portrait" data-category="portraits" data-title="Velvet Shadow Portrait" data-caption="Minimalist natural-light studio portrait emphasizing poised expression and texture.">
+            <img src="Assets/images/gallery/portraits/portrait-1.jpg" alt="Editorial Studio Portrait Woman" loading="lazy" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-cat">Portraits</span>
+              <h3 class="gallery-item-title">Velvet Shadow Portrait</h3>
+              <span class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+            </figcaption>
+          </figure>
+
+          <!-- Fashion (1) -->
+          <figure class="gallery-item ratio-tall" data-category="fashion" data-title="Chroma Editorial Muse" data-caption="Bold contemporary fashion styling captured on location with vibrant contrast.">
+            <img src="Assets/images/gallery/fashion/fashion-1.jpg" alt="High Fashion Editorial Model" loading="lazy" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-cat">Fashion</span>
+              <h3 class="gallery-item-title">Chroma Editorial Muse</h3>
+              <span class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+            </figcaption>
+          </figure>
+
+          <!-- Nature (1) -->
+          <figure class="gallery-item ratio-landscape" data-category="nature" data-title="Morning Veil Over the Ridge" data-caption="Atmospheric valley mist drifting across sunlit forest peaks at dawn.">
+            <img src="Assets/images/gallery/nature/nature-1.jpg" alt="Misty Forest Valley Landscape" loading="lazy" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-cat">Nature</span>
+              <h3 class="gallery-item-title">Morning Veil Over the Ridge</h3>
+              <span class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+            </figcaption>
+          </figure>
+
+          <!-- Events (1) -->
+          <figure class="gallery-item ratio-landscape" data-category="events" data-title="Electric Stage Atmosphere" data-caption="Live festival energy framed beneath sweeping stage beams and crowd silhouette.">
+            <img src="Assets/images/gallery/events/event-1.jpg" alt="Live Concert Event Atmosphere" loading="lazy" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-cat">Events</span>
+              <h3 class="gallery-item-title">Electric Stage Atmosphere</h3>
+              <span class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+            </figcaption>
+          </figure>
+
+          <!-- Wedding (2) -->
+          <figure class="gallery-item ratio-square" data-category="wedding" data-title="Promises in Bloom" data-caption="Intimate macro detail of heirloom wedding rings resting on botanical petals.">
+            <img src="Assets/images/gallery/wedding/wedding-2.jpg" alt="Wedding Rings Macro Photography" loading="lazy" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-cat">Wedding</span>
+              <h3 class="gallery-item-title">Promises in Bloom</h3>
+              <span class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+            </figcaption>
+          </figure>
+
+          <!-- Portraits (2) -->
+          <figure class="gallery-item ratio-tall" data-category="portraits" data-title="Monochrome Character Study" data-caption="Sculpted directional key light revealing quiet intensity in classic portrait framing.">
+            <img src="Assets/images/gallery/portraits/portrait-2.jpg" alt="Dramatic Male Portrait" loading="lazy" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-cat">Portraits</span>
+              <h3 class="gallery-item-title">Monochrome Character Study</h3>
+              <span class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+            </figcaption>
+          </figure>
+
+          <!-- Nature (2) -->
+          <figure class="gallery-item ratio-landscape" data-category="nature" data-title="Mirror of the Alpine Lake" data-caption="Still glacial waters reflecting dramatic mountain granite beneath soft twilight.">
+            <img src="Assets/images/gallery/nature/nature-2.jpg" alt="Alpine Lake Reflection Landscape" loading="lazy" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-cat">Nature</span>
+              <h3 class="gallery-item-title">Mirror of the Alpine Lake</h3>
+              <span class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+            </figcaption>
+          </figure>
+
+          <!-- Events (2) -->
+          <figure class="gallery-item ratio-square" data-category="events" data-title="Evening Gala Toast" data-caption="Candid overhead perspective of celebratory crystal glasses during an intimate reception.">
+            <img src="Assets/images/gallery/events/event-2.jpg" alt="Evening Gala Champagne Toast" loading="lazy" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-cat">Events</span>
+              <h3 class="gallery-item-title">Evening Gala Toast</h3>
+              <span class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+            </figcaption>
+          </figure>
+
+          <!-- Wedding (3) -->
+          <figure class="gallery-item ratio-landscape" data-category="wedding" data-title="Walk Into Forever" data-caption="Joyful post-ceremony recessional filled with laughter, confetti, and natural light.">
+            <img src="Assets/images/gallery/wedding/wedding-3.jpg" alt="Wedding Celebration Recessional" loading="lazy" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-cat">Wedding</span>
+              <h3 class="gallery-item-title">Walk Into Forever</h3>
+              <span class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+            </figcaption>
+          </figure>
+
+          <!-- Fashion (2) -->
+          <figure class="gallery-item ratio-square" data-category="fashion" data-title="Optics &amp; Craft Editorial" data-caption="Behind the atelier lens—precision craftsmanship meets modern visual campaign aesthetics.">
+            <img src="Assets/images/gallery/fashion/fashion-2.jpg" alt="Editorial Camera and Fashion Craft" loading="lazy" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-cat">Fashion</span>
+              <h3 class="gallery-item-title">Optics &amp; Craft Editorial</h3>
+              <span class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+            </figcaption>
+          </figure>
+
+          <!-- Portraits (3) -->
+          <figure class="gallery-item ratio-portrait" data-category="portraits" data-title="Radiant Golden Glow" data-caption="Warm, luminous lifestyle portrait capturing authentic warmth and gentle bokeh.">
+            <img src="Assets/images/gallery/portraits/portrait-3.jpg" alt="Warm Natural Light Portrait" loading="lazy" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-cat">Portraits</span>
+              <h3 class="gallery-item-title">Radiant Golden Glow</h3>
+              <span class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+            </figcaption>
+          </figure>
+
+          <!-- Nature (3) -->
+          <figure class="gallery-item ratio-landscape" data-category="nature" data-title="Amber Dusk Horizons" data-caption="Layered mountain silhouettes bathed in deep amber and violet evening light.">
+            <img src="Assets/images/gallery/nature/nature-3.jpg" alt="Sunset Over Forest Mountains" loading="lazy" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-cat">Nature</span>
+              <h3 class="gallery-item-title">Amber Dusk Horizons</h3>
+              <span class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+            </figcaption>
+          </figure>
+
+          <!-- Events (3) -->
+          <figure class="gallery-item ratio-landscape" data-category="events" data-title="Sunset Soiree Gathering" data-caption="Warm candid moments from an open-air evening celebration and social showcase.">
+            <img src="Assets/images/gallery/events/event-3.jpg" alt="Outdoor Sunset Event Celebration" loading="lazy" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-cat">Events</span>
+              <h3 class="gallery-item-title">Sunset Soiree Gathering</h3>
+              <span class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+            </figcaption>
+          </figure>
+
+          <!-- Wedding (4) -->
+          <figure class="gallery-item ratio-portrait" data-category="wedding" data-title="Timeless Bridal Elegance" data-caption="Quiet anticipatory moment before the aisle walk framed in soft natural light.">
+            <img src="Assets/images/gallery/wedding/wedding-4.jpg" alt="Bridal Ceremony Elegance" loading="lazy" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-cat">Wedding</span>
+              <h3 class="gallery-item-title">Timeless Bridal Elegance</h3>
+              <span class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+            </figcaption>
+          </figure>
+
+          <!-- Portraits (4) -->
+          <figure class="gallery-item ratio-square" data-category="portraits" data-title="Executive Studio Poise" data-caption="Clean editorial headshot balanced with subtle rim lighting and crisp depth.">
+            <img src="Assets/images/gallery/portraits/portrait-4.jpg" alt="Clean Studio Executive Portrait" loading="lazy" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-cat">Portraits</span>
+              <h3 class="gallery-item-title">Executive Studio Poise</h3>
+              <span class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+            </figcaption>
+          </figure>
+
+          <!-- Fashion (3) -->
+          <figure class="gallery-item ratio-landscape" data-category="fashion" data-title="Backlit Silhouette Frame" data-caption="Editorial field shoot harnessing dramatic sun flare and dynamic composition.">
+            <img src="Assets/images/gallery/fashion/fashion-3.jpg" alt="Backlit Editorial Photography" loading="lazy" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-cat">Fashion</span>
+              <h3 class="gallery-item-title">Backlit Silhouette Frame</h3>
+              <span class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+            </figcaption>
+          </figure>
+
+          <!-- Nature (4) -->
+          <figure class="gallery-item ratio-tall" data-category="nature" data-title="Cascades of Autumn Mist" data-caption="Roaring forest waterfalls framed by warm copper canopies and drifting spray.">
+            <img src="Assets/images/gallery/nature/nature-4.jpg" alt="Autumn Waterfall Nature Photography" loading="lazy" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-cat">Nature</span>
+              <h3 class="gallery-item-title">Cascades of Autumn Mist</h3>
+              <span class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+            </figcaption>
+          </figure>
+
+          <!-- Events (4) -->
+          <figure class="gallery-item ratio-landscape" data-category="events" data-title="Spotlight &amp; Encore" data-caption="Vibrant concert lasers and ecstatic audience energy frozen in crisp motion.">
+            <img src="Assets/images/gallery/events/event-4.jpg" alt="Concert Stage Lasers Crowd" loading="lazy" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-cat">Events</span>
+              <h3 class="gallery-item-title">Spotlight &amp; Encore</h3>
+              <span class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. WHY CHOOSE PHOTOLAND ==================== -->
+    <section id="why-choose" class="section-padding bg-matte-black">
+      <div class="container">
+        <div class="row justify-content-center text-center mb-5 reveal-on-scroll" data-animation="fade-up">
+          <div class="col-lg-8">
+            <div class="section-eyebrow">The PHOTOLAND Standard</div>
+            <h2 class="section-heading">More Than Photography. We Capture Emotions.</h2>
+            <div class="heading-divider mx-auto mb-3"></div>
+            <p class="body-copy">
+              Every detail—from pre-shoot creative direction to museum-grade archival finishing—is crafted to exceed expectations.
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3 reveal-on-scroll" data-animation="fade-up">
+            <div class="feature-card">
+              <div class="feature-number">01</div>
+              <div class="feature-icon-box"><i class="bi bi-eye"></i></div>
+              <h3 class="feature-title">Creative Vision</h3>
+              <p class="feature-desc">Custom mood boards, editorial framing, and storytelling tailored to your personality and setting.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3 reveal-on-scroll" data-animation="fade-up">
+            <div class="feature-card">
+              <div class="feature-number">02</div>
+              <div class="feature-icon-box"><i class="bi bi-camera-reels"></i></div>
+              <h3 class="feature-title">Professional Equipment</h3>
+              <p class="feature-desc">Flagship full-frame bodies, cinema prime lenses, and Profoto studio lighting for unmatched clarity.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3 reveal-on-scroll" data-animation="fade-up">
+            <div class="feature-card">
+              <div class="feature-number">03</div>
+              <div class="feature-icon-box"><i class="bi bi-award"></i></div>
+              <h3 class="feature-title">Experienced Photographers</h3>
+              <p class="feature-desc">Seasoned visual directors who put you at ease so natural, unforced moments unfold effortlessly.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3 reveal-on-scroll" data-animation="fade-up">
+            <div class="feature-card">
+              <div class="feature-number">04</div>
+              <div class="feature-icon-box"><i class="bi bi-sliders2"></i></div>
+              <h3 class="feature-title">High-Quality Editing</h3>
+              <p class="feature-desc">Signature film-inspired color grading, subtle skin retouching, and print-ready high-resolution delivery.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. OUR TEAM SECTION ==================== -->
+    <section id="team" class="section-padding bg-charcoal-deep">
+      <div class="container">
+        <div class="row justify-content-center text-center mb-5 reveal-on-scroll" data-animation="fade-up">
+          <div class="col-lg-8">
+            <div class="section-eyebrow">The Artists</div>
+            <h2 class="section-heading">Meet the Creative Minds</h2>
+            <div class="heading-divider mx-auto mb-3"></div>
+            <p class="body-copy">
+              A dedicated collective of storytellers, lighting specialists, colorists, and filmmakers behind every PHOTOLAND frame.
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <!-- Team Member 1: Studio Founder -->
+          <div class="col-sm-6 col-lg-3 reveal-on-scroll" data-animation="fade-up">
+            <article class="team-card">
+              <div class="team-img-wrap">
+                <img src="Assets/images/team/founder.jpg" alt="Aarav Mehta — Studio Founder" loading="lazy" />
+                <div class="team-socials">
+                  <a href="#contact" aria-label="Studio Founder Instagram"><i class="bi bi-instagram"></i></a>
+                  <a href="#contact" aria-label="Studio Founder LinkedIn"><i class="bi bi-linkedin"></i></a>
+                  <a href="#gallery" aria-label="Studio Founder Portfolio"><i class="bi bi-images"></i></a>
+                </div>
+              </div>
+              <div class="team-info">
+                <span class="team-role">Studio Founder</span>
+                <h3 class="team-name">Aarav Mehta</h3>
+                <p class="team-bio">Architectural and wedding visionary shaping PHOTOLAND’s signature warm editorial aesthetic.</p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Team Member 2: Lead Photographer -->
+          <div class="col-sm-6 col-lg-3 reveal-on-scroll" data-animation="fade-up">
+            <article class="team-card">
+              <div class="team-img-wrap">
+                <img src="Assets/images/team/lead-photographer.jpg" alt="Elena Vance — Lead Photographer" loading="lazy" />
+                <div class="team-socials">
+                  <a href="#contact" aria-label="Lead Photographer Instagram"><i class="bi bi-instagram"></i></a>
+                  <a href="#contact" aria-label="Lead Photographer LinkedIn"><i class="bi bi-linkedin"></i></a>
+                  <a href="#gallery" aria-label="Lead Photographer Portfolio"><i class="bi bi-images"></i></a>
+                </div>
+              </div>
+              <div class="team-info">
+                <span class="team-role">Lead Photographer</span>
+                <h3 class="team-name">Elena Vance</h3>
+                <p class="team-bio">Specialist in luxury fashion editorials and expressive natural-light portraiture.</p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Team Member 3: Creative Editor -->
+          <div class="col-sm-6 col-lg-3 reveal-on-scroll" data-animation="fade-up">
+            <article class="team-card">
+              <div class="team-img-wrap">
+                <img src="Assets/images/team/creative-editor.jpg" alt="Julian Brooks — Creative Editor" loading="lazy" />
+                <div class="team-socials">
+                  <a href="#contact" aria-label="Creative Editor Instagram"><i class="bi bi-instagram"></i></a>
+                  <a href="#contact" aria-label="Creative Editor LinkedIn"><i class="bi bi-linkedin"></i></a>
+                  <a href="#gallery" aria-label="Creative Editor Portfolio"><i class="bi bi-images"></i></a>
+                </div>
+              </div>
+              <div class="team-info">
+                <span class="team-role">Creative Editor</span>
+                <h3 class="team-name">Julian Brooks</h3>
+                <p class="team-bio">Master colorist and fine-art retoucher crafting rich tonal depth across every collection.</p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Team Member 4: Videographer -->
+          <div class="col-sm-6 col-lg-3 reveal-on-scroll" data-animation="fade-up">
+            <article class="team-card">
+              <div class="team-img-wrap">
+                <img src="Assets/images/team/videographer.jpg" alt="Marcus Chen — Videographer" loading="lazy" />
+                <div class="team-socials">
+                  <a href="#contact" aria-label="Videographer Instagram"><i class="bi bi-instagram"></i></a>
+                  <a href="#contact" aria-label="Videographer YouTube"><i class="bi bi-youtube"></i></a>
+                  <a href="#gallery" aria-label="Videographer Portfolio"><i class="bi bi-film"></i></a>
+                </div>
+              </div>
+              <div class="team-info">
+                <span class="team-role">Videographer</span>
+                <h3 class="team-name">Marcus Chen</h3>
+                <p class="team-bio">Cinematographer directing fluid 4K narrative films, gimbals, and atmospheric soundscapes.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. TESTIMONIAL SECTION ==================== -->
+    <section id="testimonials" class="section-padding bg-matte-black">
+      <div class="container">
+        <div class="row justify-content-center text-center mb-5 reveal-on-scroll" data-animation="fade-up">
+          <div class="col-lg-8">
+            <div class="section-eyebrow">Client Stories</div>
+            <h2 class="section-heading">Beautiful Words from Our Clients</h2>
+            <div class="heading-divider mx-auto"></div>
+          </div>
+        </div>
+
+        <div class="row justify-content-center reveal-on-scroll" data-animation="fade-up">
+          <div class="col-lg-9">
+            <div id="testimonialCarousel" class="carousel slide testimonial-carousel" data-bs-ride="carousel" data-bs-interval="6500">
+              <div class="carousel-inner">
+                <!-- Testimonial 1 -->
+                <div class="carousel-item active">
+                  <div class="testimonial-card text-center">
+                    <div class="quote-mark" aria-hidden="true"><i class="bi bi-quote"></i></div>
+                    <div class="testimonial-stars mb-3" aria-label="5 out of 5 stars">
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                    </div>
+                    <p class="testimonial-quote">
+                      “PHOTOLAND captured our wedding weekend with such grace and emotion. Every single photograph feels like a still from a classic film—looking through our album brings back the exact warmth of the day.”
+                    </p>
+                    <div class="testimonial-author d-inline-flex align-items-center gap-3 mt-3">
+                      <img src="Assets/images/testimonials/client-1.jpg" alt="Riya &amp; Kabir Sharma" class="testimonial-avatar" />
+                      <div class="text-start">
+                        <h3 class="client-name">Riya &amp; Kabir Sharma</h3>
+                        <span class="client-session">Wedding &amp; Pre-Wedding Collection</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="carousel-item">
+                  <div class="testimonial-card text-center">
+                    <div class="quote-mark" aria-hidden="true"><i class="bi bi-quote"></i></div>
+                    <div class="testimonial-stars mb-3" aria-label="5 out of 5 stars">
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                    </div>
+                    <p class="testimonial-quote">
+                      “From lighting design to styling guidance, their studio team elevated our seasonal fashion lookbook beyond anything we imagined. Crisp detail, effortless energy, and gallery-worthy retouching.”
+                    </p>
+                    <div class="testimonial-author d-inline-flex align-items-center gap-3 mt-3">
+                      <img src="Assets/images/testimonials/client-2.jpg" alt="Sofia Laurent" class="testimonial-avatar" />
+                      <div class="text-start">
+                        <h3 class="client-name">Sofia Laurent</h3>
+                        <span class="client-session">Fashion Editorial Campaign</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="carousel-item">
+                  <div class="testimonial-card text-center">
+                    <div class="quote-mark" aria-hidden="true"><i class="bi bi-quote"></i></div>
+                    <div class="testimonial-stars mb-3" aria-label="5 out of 5 stars">
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                    </div>
+                    <p class="testimonial-quote">
+                      “We hired PHOTOLAND for both executive portraits and our annual gala evening. Their professionalism was discreet yet everywhere at once—delivering remarkable images within days.”
+                    </p>
+                    <div class="testimonial-author d-inline-flex align-items-center gap-3 mt-3">
+                      <img src="Assets/images/testimonials/client-3.jpg" alt="Daniel Mercer" class="testimonial-avatar" />
+                      <div class="text-start">
+                        <h3 class="client-name">Daniel Mercer</h3>
+                        <span class="client-session">Corporate Gala &amp; Studio Portraits</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Carousel Controls & Indicators -->
+              <div class="testimonial-controls d-flex align-items-center justify-content-center gap-4 mt-4">
+                <button class="carousel-nav-btn" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev" aria-label="Previous testimonial">
+                  <i class="bi bi-arrow-left"></i>
+                </button>
+
+                <div class="carousel-indicators position-static m-0">
+                  <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                  <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                  <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+
+                <button class="carousel-nav-btn" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next" aria-label="Next testimonial">
+                  <i class="bi bi-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 10. BOOKING CTA SECTION ==================== -->
+    <section id="booking" class="booking-cta-section">
+      <div class="booking-cta-overlay"></div>
+      <div class="container position-relative z-2">
+        <div class="row justify-content-center text-center reveal-on-scroll" data-animation="fade-up">
+          <div class="col-lg-8">
+            <span class="section-eyebrow">Reserve Your Date</span>
+            <h2 class="booking-cta-title">Ready to Capture Your Special Moments?</h2>
+            <p class="booking-cta-copy mb-4">
+              Seasonal wedding dates and bespoke studio sessions fill quickly. Share your vision with us and let us craft something unforgettable together.
+            </p>
+            <a href="#contact" class="btn btn-gold-primary btn-lg-lux js-scroll-booking">
+              <span>Book Your Session</span>
+              <i class="bi bi-arrow-down-right ms-2"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 9. CONTACT US SECTION ==================== -->
+    <section id="contact" class="section-padding bg-charcoal-deep">
+      <div class="container">
+        <div class="row justify-content-center text-center mb-5 reveal-on-scroll" data-animation="fade-up">
+          <div class="col-lg-8">
+            <div class="section-eyebrow">Get In Touch</div>
+            <h2 class="section-heading">Let's Create Something Beautiful</h2>
+            <div class="heading-divider mx-auto mb-3"></div>
+            <p class="body-copy">
+              Tell us about your upcoming celebration, portrait sitting, or creative brief. We respond to all inquiries within 24 hours.
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-5 align-items-stretch">
+          <!-- Contact Details + Map Placeholder -->
+          <div class="col-lg-5 reveal-on-scroll" data-animation="slide-left">
+            <div class="contact-info-panel h-100 d-flex flex-column justify-content-between">
+              <div>
+                <h3 class="panel-heading mb-4">Studio Information</h3>
+
+                <ul class="contact-details-list list-unstyled mb-4">
+                  <li class="contact-detail-item">
+                    <div class="contact-icon"><i class="bi bi-telephone"></i></div>
+                    <div>
+                      <span class="detail-label">Phone Placeholder</span>
+                      <a href="tel:+00000000000" class="detail-value">+00 (000) 000-0000</a>
+                    </div>
+                  </li>
+                  <li class="contact-detail-item">
+                    <div class="contact-icon"><i class="bi bi-envelope"></i></div>
+                    <div>
+                      <span class="detail-label">Email Placeholder</span>
+                      <a href="mailto:studio@photoland.example" class="detail-value">studio@photoland.example</a>
+                    </div>
+                  </li>
+                  <li class="contact-detail-item">
+                    <div class="contact-icon"><i class="bi bi-geo-alt"></i></div>
+                    <div>
+                      <span class="detail-label">Studio Address Placeholder</span>
+                      <span class="detail-value">123 Studio Avenue, Creative District, City 00000</span>
+                    </div>
+                  </li>
+                  <li class="contact-detail-item">
+                    <div class="contact-icon"><i class="bi bi-clock"></i></div>
+                    <div>
+                      <span class="detail-label">Working Hours</span>
+                      <span class="detail-value">Mon – Sat: 09:00 AM – 07:00 PM<br />Sunday: By Private Appointment</span>
+                    </div>
+                  </li>
+                </ul>
+
+                <div class="d-grid mb-4">
+                  <a href="https://wa.me/00000000000" target="_blank" rel="noopener" class="btn btn-whatsapp">
+                    <i class="bi bi-whatsapp me-2"></i>Chat on WhatsApp (Placeholder)
+                  </a>
+                </div>
+              </div>
+
+              <!-- Google Maps Embed Placeholder -->
+              <div class="map-placeholder" aria-label="Google Maps Embed Placeholder">
+                <div class="map-grid-bg" aria-hidden="true"></div>
+                <div class="map-placeholder-content">
+                  <div class="map-pin-badge">
+                    <i class="bi bi-geo-alt-fill"></i>
+                  </div>
+                  <p class="map-title mb-1">PHOTOLAND Studio Location</p>
+                  <p class="map-sub mb-2">Google Maps Embed Placeholder — Replace with your studio iframe URL</p>
+                  <span class="map-chip"><i class="bi bi-map me-1"></i>Creative District Placeholder</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Contact & Booking Form -->
+          <div class="col-lg-7 reveal-on-scroll" data-animation="slide-up">
+            <div class="contact-form-panel h-100" id="contact-form">
+              <h3 class="panel-heading mb-2">Session Inquiry &amp; Booking Form</h3>
+              <p class="body-copy small mb-4">Complete the details below to check availability and receive a custom studio proposal.</p>
+
+              <!-- Success Message -->
+              <div id="formSuccessAlert" class="alert alert-gold d-none mb-4" role="alert">
+                <div class="d-flex align-items-start gap-3">
+                  <i class="bi bi-check-circle-fill fs-4 text-gold"></i>
+                  <div>
+                    <h4 class="alert-heading h6 mb-1">Thank You! Your Session Request Has Been Received.</h4>
+                    <p class="mb-0 small" id="formSuccessDetails">Our creative team at PHOTOLAND will reach out shortly to confirm your preferred date and consultation.</p>
+                  </div>
+                </div>
+              </div>
+
+              <form id="bookingForm" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="fullName" class="form-label">Full Name <span class="text-gold">*</span></label>
+                    <input type="text" class="form-control lux-input" id="fullName" name="fullName" placeholder="Your full name" required />
+                    <div class="invalid-feedback">Please enter your full name (at least 2 characters).</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="emailAddress" class="form-label">Email Address <span class="text-gold">*</span></label>
+                    <input type="email" class="form-control lux-input" id="emailAddress" name="emailAddress" placeholder="you@example.com" required />
+                    <div class="invalid-feedback">Please provide a valid email address.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="phoneNumber" class="form-label">Phone Number <span class="text-gold">*</span></label>
+                    <input type="tel" class="form-control lux-input" id="phoneNumber" name="phoneNumber" placeholder="+00 000 000 0000" required />
+                    <div class="invalid-feedback">Please enter a valid phone number (at least 7 digits).</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="serviceSelect" class="form-label">Select Photography Service <span class="text-gold">*</span></label>
+                    <select class="form-select lux-input" id="serviceSelect" name="service" required>
+                      <option value="" selected disabled>Choose a service...</option>
+                      <option value="Wedding Photography">Wedding Photography</option>
+                      <option value="Pre-Wedding Photography">Pre-Wedding Photography</option>
+                      <option value="Portrait Photography">Portrait Photography</option>
+                      <option value="Fashion Photography">Fashion Photography</option>
+                      <option value="Event Photography">Event Photography</option>
+                      <option value="Product Photography">Product Photography</option>
+                      <option value="Baby Photography">Baby Photography</option>
+                      <option value="Cinematic Videography">Cinematic Videography</option>
+                    </select>
+                    <div class="invalid-feedback">Please select a photography or videography service.</div>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="preferredDate" class="form-label">Preferred Date <span class="text-gold">*</span></label>
+                    <input type="date" class="form-control lux-input" id="preferredDate" name="preferredDate" required />
+                    <div class="invalid-feedback">Please choose a valid upcoming session date.</div>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="messageInput" class="form-label">Message <span class="text-gold">*</span></label>
+                    <textarea class="form-control lux-input" id="messageInput" name="message" rows="4" placeholder="Tell us about your vision, location, and story..." required></textarea>
+                    <div class="invalid-feedback">Please share a brief message about your session (at least 10 characters).</div>
+                  </div>
+
+                  <div class="col-12 pt-2">
+                    <button type="submit" class="btn btn-gold-primary w-100">
+                      <i class="bi bi-send me-2"></i>Send Booking Request
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 11. FOOTER ==================== -->
+  <footer class="photoland-footer bg-matte-black">
+    <div class="container">
+      <div class="row g-4 pb-5 border-bottom border-lux">
+        <!-- Brand Summary -->
+        <div class="col-lg-4">
+          <a href="#hero" class="footer-brand d-inline-flex align-items-center gap-2 mb-3 text-decoration-none">
+            <img src="Assets/images/logo.png" alt="PHOTOLAND Logo" class="footer-logo-img" />
+            <div>
+              <span class="brand-title d-block">PHOTOLAND</span>
+              <span class="footer-tagline">Capturing Moments. Creating Memories.</span>
+            </div>
+          </a>
+          <p class="footer-desc mb-4">
+            A luxury creative photography and cinema studio dedicated to turning fleeting emotions into timeless heirlooms.
+          </p>
+          <div class="footer-socials d-flex gap-2">
+            <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="PHOTOLAND Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="PHOTOLAND Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="PHOTOLAND YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="https://wa.me/00000000000" target="_blank" rel="noopener" aria-label="PHOTOLAND WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Navigation -->
+        <div class="col-6 col-md-4 col-lg-2">
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links list-unstyled">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#team">Our Team</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Our Services Links -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <h4 class="footer-heading">Our Services</h4>
+          <ul class="footer-links list-unstyled">
+            <li><a href="#contact" class="js-select-service" data-service="Wedding Photography">Wedding Photography</a></li>
+            <li><a href="#contact" class="js-select-service" data-service="Pre-Wedding Photography">Pre-Wedding Photography</a></li>
+            <li><a href="#contact" class="js-select-service" data-service="Portrait Photography">Portrait Photography</a></li>
+            <li><a href="#contact" class="js-select-service" data-service="Fashion Photography">Fashion Photography</a></li>
+            <li><a href="#contact" class="js-select-service" data-service="Event Photography">Event Photography</a></li>
+            <li><a href="#contact" class="js-select-service" data-service="Cinematic Videography">Cinematic Videography</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Details Placeholders -->
+        <div class="col-md-4 col-lg-3">
+          <h4 class="footer-heading">Studio Contact</h4>
+          <ul class="footer-contact list-unstyled">
+            <li><i class="bi bi-telephone"></i><span>+00 (000) 000-0000</span></li>
+            <li><i class="bi bi-envelope"></i><span>studio@photoland.example</span></li>
+            <li><i class="bi bi-geo-alt"></i><span>123 Studio Avenue, Creative District, City 00000</span></li>
+            <li><i class="bi bi-clock"></i><span>Mon – Sat: 09:00 AM – 07:00 PM</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center pt-4 gap-2">
+        <p class="mb-0 copyright-text">&copy; 2026 PHOTOLAND Photography Studio. All Rights Reserved.</p>
+        <p class="mb-0 credit-text">Designed for timeless visual storytelling.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== GALLERY LIGHTBOX POPUP ==================== -->
+  <div class="lightbox-modal" id="galleryLightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" aria-hidden="true">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-container">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">
+        <i class="bi bi-x-lg"></i>
+      </button>
+
+      <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">
+        <i class="bi bi-chevron-left"></i>
+      </button>
+
+      <div class="lightbox-stage">
+        <img src="" alt="" id="lightboxImg" class="lightbox-image" />
+        <div class="lightbox-caption-bar">
+          <div>
+            <span class="lightbox-category" id="lightboxCategory"></span>
+            <h3 class="lightbox-title" id="lightboxTitle"></h3>
+            <p class="lightbox-caption" id="lightboxCaption"></p>
+          </div>
+          <span class="lightbox-counter" id="lightboxCounter">1 / 19</span>
+        </div>
+      </div>
+
+      <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">
+        <i class="bi bi-chevron-right"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- ==================== BACK TO TOP BUTTON ==================== -->
+  <button type="button" id="backToTop" class="back-to-top" aria-label="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+  <!-- Custom Application Script -->
+  <script src="Assets/js/script.js"></script>
+</body>
+</html>
